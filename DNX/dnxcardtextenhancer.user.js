@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         DuelingNexus - Card Text Enhancer
 // @namespace    https://github.com/wajihbenslama
-// @version      1.0
+// @version      1.0.1
 // @description  Enhances card descriptions with formatting and styling
 // @author       Wajih Ben Slama
 // @match        https://duelingnexus.com/duel/*
