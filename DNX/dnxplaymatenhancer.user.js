@@ -5,6 +5,8 @@
 // @description  Make the Playmat Highlighted by making card zone backgrounds transparent
 // @author       Wajih Ben Slama
 // @match        https://duelingnexus.com/duel/*
+// @match        https://duelingnexus.com/replay/*
+// @match        https://duelingnexus.com/game/*
 // @grant        none
 // ==/UserScript==
 
