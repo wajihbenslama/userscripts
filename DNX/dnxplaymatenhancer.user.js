@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         DuelingNexus - Playmat Enhancer
 // @namespace    https://github.com/wajihbenslama
-// @version      1.0
+// @version      1.0.1
 // @description  Make the Playmat Highlighted by making card zone backgrounds transparent
 // @author       Wajih Ben Slama
 // @match        https://duelingnexus.com/duel/*
