@@ -5,6 +5,8 @@
 // @description  Enhances card descriptions with formatting and styling
 // @author       Wajih Ben Slama
 // @match        https://duelingnexus.com/duel/*
+// @match        https://duelingnexus.com/replay/*
+// @match        https://duelingnexus.com/game/*
 // @match        https://duelingnexus.com/editor/*
 // @grant        none
 // ==/UserScript==
